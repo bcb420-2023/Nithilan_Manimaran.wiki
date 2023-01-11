@@ -1,5 +1,5 @@
 ## Objective
-The objective of this entry is to record the progress of completion of the first assignment in the course, which includes account setup, creation of a student wiki page, and downloading Docker.
+The objective of this entry was to complete the steps outlined for account setup, get familiar with github and how to write journal entries with reference to [this guide](https://bcb420-2023.github.io/General_course_prep/journal.html). 
 
 ## Steps Taken
 - Joined the course github
