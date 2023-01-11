@@ -6,6 +6,6 @@ Welcome to the Nithilan_Manimaran wiki!
 - You can reach me at nithilan.manimaran@mail.utoronto.ca
 
 # Journal
-- Entry #1 - Setup
+- Entry #1 - [Setup](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Journal-Entry-:-Setup)
 
 # Assignments
