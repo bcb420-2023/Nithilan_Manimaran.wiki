@@ -8,7 +8,7 @@ Welcome to the Nithilan_Manimaran wiki!
 # Journal
 - Entry #1 - [Setup](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Journal-Entry-:-Setup)
 - Entry #2 - [Docker](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Journal-Entry-:-Docker)
-- Entry #3 - [Assignment 1]
+- Entry #3 - [Assignment 1](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Journal-Entry---Assignment-1)
 
 # Assignments
 Assignment 1 - https://github.com/bcb420-2023/Nithilan_Manimaran/blob/main/Assignment%201
