@@ -10,6 +10,7 @@ Welcome to the Nithilan_Manimaran wiki!
 - Entry #2 - [Docker](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Journal-Entry-:-Docker)
 - Entry #3 - [Assignment 1](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Journal-Entry---Assignment-1)
 - Entry #4 - [Annotation Sources](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Homework---Annotation-sources)
+- Entry #5 - [g:profiler](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Journal-Entry:-g:profiler)
 
 # Assignments
 Assignment 1 - https://github.com/bcb420-2023/Nithilan_Manimaran/blob/main/Assignment%201
