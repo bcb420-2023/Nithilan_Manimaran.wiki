@@ -14,3 +14,4 @@ Welcome to the Nithilan_Manimaran wiki!
 
 # Assignments
 Assignment 1 - https://github.com/bcb420-2023/Nithilan_Manimaran/blob/main/Assignment%201
+Assignment 2 - https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Assignment-%232
