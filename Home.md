@@ -12,7 +12,7 @@ Welcome to the Nithilan_Manimaran wiki!
 - Entry #4 - [Annotation Sources](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Homework---Annotation-sources)
 - Entry #5 - [g:profiler](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Journal-Entry:-g:profiler)
 - Entry #6 - [Assignment 2](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Assignment-%232)
-- Entry #6 - [Assignment 3](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Assignment-%233)
+- Entry #7 - [Assignment 3](https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Assignment-%233)
 
 # Assignments
 - Assignment 1 - https://github.com/bcb420-2023/Nithilan_Manimaran/blob/main/Assignment%201
